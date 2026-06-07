@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+*.DS_Store
+Thumbs.db
+.claude/
+DROP-*.txt
+assets/brand-guide/
